@@ -34,3 +34,4 @@ Google Analytics 4 · Google Search Console · Google Sheets · Google Apps Scri
 
 ## What I learned
 Explore the data before deciding what to show, and pick the tool that fits the audience.
+
