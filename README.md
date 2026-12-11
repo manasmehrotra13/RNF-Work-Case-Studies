@@ -19,7 +19,7 @@ Newest work first.
 | 1 | [The Scale Agency Dashboard](01-the-scale-agency-dashboard.md) | My latest work: one web app with 35+ tabs, used by about 65 people, that replaced a pile of spreadsheets |
 | 2 | [PM Recommendations](02-pm-recommendations.md) | Ranks project managers for each new client, with a fair-share rule |
 | 3 | [Contest Dashboards](03-contest-dashboards.md) | Live TV leaderboards for the Singapore, Dubai and ROW contests, with clear scoring rules |
-| 4 | [Client Analytics Dashboard](04a-client-analytics-dashboard.md) | 43 KPIs from Google Analytics, Search Console and LinkedIn outreach |
+| 4 | [Client Analytics Dashboard](04-client-analytics-dashboard.md) | 43 KPIs from Google Analytics, Search Console and LinkedIn outreach |
 | 5 | [Video Meet Reconciliation System](05-video-meet-reconciliation-system.md) | Daily call and meeting numbers for 40+ staff from Google Meet, RingCentral and HubSpot |
 | 6 | [Email Marketing Dashboard](06-email-marketing-dashboard.md) | 200,000+ contacts across three regions, with duplicate checks and daily limits |
 | 7 | [Lead Assignment](07-lead-assignment.md) | From fully manual to fully automatic, every day |
