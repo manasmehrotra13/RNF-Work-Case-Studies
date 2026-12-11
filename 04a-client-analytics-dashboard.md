@@ -1,4 +1,4 @@
-# 4a. Client Analytics Dashboard ("Meridian Partners")
+# 4. Client Analytics Dashboard ("Meridian Partners")
 
 **RNF Technologies · 2026 · built for a client; the client's name has been changed**
 
